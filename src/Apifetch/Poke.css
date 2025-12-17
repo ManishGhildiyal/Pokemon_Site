@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== Background ===== */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffcb05, #3b4cca);
+}
+
+/* ===== Page Section ===== */
+section {
+  width: 100%;
+  padding: 40px 20px;
+}
+
+/* ===== Heading ===== */
+header h1 {
+  text-align: center;
+  color: #fff;
+  font-size: 2.6rem;
+  margin-bottom: 40px;
+  text-shadow: 2px 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+/* === Search bar === */
+
+input {
+  display: block;
+  margin: 0 auto 30px;
+  padding: 10px 16px;
+  width: 320px;
+  max-width: 90%;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+
+/* ===== Grid ===== */
+ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 28px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ===== Card ===== */
+li {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 22px;
+  min-width: 300px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+  transition: 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+li::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #ffcb05, #3b4cca);
+  opacity: 0.07;
+}
+
+li:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35);
+}
+
+/* ===== Image ===== */
+li img {
+  width: 120px;
+  height: 120px;
+  display: block;
+  margin: 10px auto;
+}
+
+/* ===== Inner Content → GRID ===== */
+li section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  text-align: center;
+}
+
+/* ===== Name ===== */
+li h2 {
+  grid-column: span 3;
+}
+
+li h2 span {
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-transform: capitalize;
+  color: #333;
+}
+
+/* ===== Type Badge ===== */
+li section div {
+  grid-column: span 3;
+}
+
+li section div p span {
+  display: inline-block;
+  background: linear-gradient(135deg, #f0c20a, #c290e8);
+  color: #fff;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+/* ===== Feature Boxes ===== */
+li section p {
+  background: #f5f6fa;
+  padding: 8px 6px;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin: 0;
+  white-space: nowrap;
+}
+
+/* ===== Abilities ===== */
+li section p:last-child {
+  background: #eef2ff;
+  color: #3b4cca;
+}
+
+/* ===== Text ===== */
+li section p span {
+  color: #333;
+}
+
+/* ===== Loader / Error ===== */
+div > h1 {
+  text-align: center;
+  color: #fff;
+  font-size: 2.2rem;
+  margin-top: 120px;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.4; }
+  50% { opacity: 1; }
+  100% { opacity: 0.4; }
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 2rem;
+  }
+
+  li img {
+    width: 100px;
+    height: 100px;
+  }
+}
